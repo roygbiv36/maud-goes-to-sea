@@ -1,0 +1,3 @@
+These typefaces are used under the SIL Open Font License 1.1, https://openfontlicense.org
+Caprasimo (Phaedra Charles, Flavia Zimbardi), Andika (SIL International), Caveat (Impallari Type)
+Schoolbell (Font Diner) is used under the Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
