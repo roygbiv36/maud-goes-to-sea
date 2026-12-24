@@ -2,7 +2,7 @@
 
 Otti is seventy-six and keeps goats. Maud is the hill she keeps them on. Ring the goat bell and the hill opens an eye, stands up, turns out to be an old lady too, and copies whatever you do, sixty times the size. Walk, lift, throw, jump, and make things grow.
 
-The first two of seven worlds, Up Maud and The Tidy Shire, are here, with a practice ground to try her out in. The rest are being built and will turn up in the same place.
+The first three of seven worlds, Up Maud, The Tidy Shire and The Long Stair, are here, with a practice ground to try her out in. The rest are being built and will turn up in the same place.
 
 **Play: https://roygbiv36.github.io/maud-goes-to-sea/**
 
@@ -14,7 +14,7 @@ This is one of the games on the **[Game Channel](https://roygbiv36.github.io/gam
 
 | | | Page | Repo |
 |---|---|---|---|
-| **Maud Goes to Sea** (this one) | An old goatherd, and the hill that gets up and copies her. Two of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Maud Goes to Sea** (this one) | An old goatherd, and the hill that gets up and copies her. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
 | **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
 | **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
 | **Tilled** | A farming strategy board game with a 3D board | [Play](https://roygbiv36.github.io/tilled/) | [tilled](https://github.com/roygbiv36/tilled) |
