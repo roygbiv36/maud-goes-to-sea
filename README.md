@@ -2,8 +2,22 @@
 
 Otti is seventy-six and keeps goats. Maud is the hill she keeps them on. Ring the goat bell and the hill opens an eye, stands up, turns out to be an old lady too, and copies whatever you do, sixty times the size. Walk, lift, throw, jump, and make things grow.
 
-The first of seven worlds, Up Maud, is here and finished. The rest are being built and will turn up in the same place.
+The first two of seven worlds, Up Maud and The Tidy Shire, are here, with a practice ground to try her out in. The rest are being built and will turn up in the same place.
 
-Play: https://roygbiv36.github.io/maud-goes-to-sea/
+**Play: https://roygbiv36.github.io/maud-goes-to-sea/**
 
 This repo holds only the finished build.
+
+## The Game Channel
+
+This is one of the games on the **[Game Channel](https://roygbiv36.github.io/game-channel/)**, one page that always loads the newest build of every game and works with a controller, a keyboard or a touch screen ([its repo](https://github.com/roygbiv36/game-channel)).
+
+| | | Page | Repo |
+|---|---|---|---|
+| **Maud Goes to Sea** (this one) | An old goatherd, and the hill that gets up and copies her. Two of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
+| **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
+| **Tilled** | A farming strategy board game with a 3D board | [Play](https://roygbiv36.github.io/tilled/) | [tilled](https://github.com/roygbiv36/tilled) |
+| **Loose Ends** | A paper octopus with her string cut, and eight islands to tie back together | [Play](https://roygbiv36.github.io/loose-ends/) | [loose-ends](https://github.com/roygbiv36/loose-ends) |
+| **The Lamp-Lighting Machine** | An animated old-time machine that lights one lamp | [Watch](https://roygbiv36.github.io/rube-goldberg/) | [rube-goldberg](https://github.com/roygbiv36/rube-goldberg) |
+| **Game Channel** | All of them on one page | [Open](https://roygbiv36.github.io/game-channel/) | [game-channel](https://github.com/roygbiv36/game-channel) |
