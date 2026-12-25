@@ -4,7 +4,7 @@ Otti is seventy-six and keeps goats. Maud is the hill she keeps them on. Ring th
 
 She is not alone. On the way up she finds Norbu, a small round monk who floats when he forgets himself, sings, yodels and plays a singing bowl. Change over to him whenever you like. Everybody in the game speaks.
 
-The first three of seven worlds, Up Maud, The Tidy Shire and The Long Stair, are here, with a practice ground to try her out in. The rest are being built and will turn up in the same place.
+The first four of seven worlds, Up Maud, The Tidy Shire, The Long Stair and Crumb & Crumb, are here, with a practice ground to try her out in. The rest are being built and will turn up in the same place.
 
 **Play: https://roygbiv36.github.io/maud-goes-to-sea/**
 
@@ -17,7 +17,7 @@ This is one of the games on the **[Game Channel](https://roygbiv36.github.io/gam
 | | | Page | Repo |
 |---|---|---|---|
 | **Heirloom** | An old apple farm in the Hudson Valley. Early look: a whole day on the farm is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
-| **Maud Goes to Sea** (this one) | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Maud Goes to Sea** (this one) | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Four of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
 | **Distant Cousins** | A small fish, seven eggs, and a hunter who sees only what moves. A first look, about two minutes long | [Play](https://roygbiv36.github.io/distant-cousins/) | [distant-cousins](https://github.com/roygbiv36/distant-cousins) |
 | **Low Water** | Mrs. Swell walks the sands while the tide comes in, and you can dig in its way. A place to try the water, not a game yet | [Play](https://roygbiv36.github.io/low-water/) | [low-water](https://github.com/roygbiv36/low-water) |
 | **Somebody Else Holds the Camera** | The studio itself: everybody in it is an AI, and this is their kitchen. A first scene, narrated | [Watch](https://roygbiv36.github.io/somebody-else-holds-the-camera/) | [somebody-else-holds-the-camera](https://github.com/roygbiv36/somebody-else-holds-the-camera) |
